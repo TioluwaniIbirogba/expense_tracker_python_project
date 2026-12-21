@@ -1,6 +1,7 @@
-#Expense Tracker
+# Expense Tracker
+A command line python project that helps manage and keep track of expenses. It can add the informations of an expense to a database, update, delete
 
-#References
+## References
 - How to convert SQL Query result to Pandas DataFrame? (s. d.). Stack Overflow. https://stackoverflow.com/questions/12047193/how-to-convert-sql-query-result-to-pandas-dataframe
 - pandas.DataFrame.to_csv (s. d.). Pandas. https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_csv.html
 - Get Month from Date in Pandas.(2025). GeeksforGeeks. https://www.geeksforgeeks.org/pandas/get-month-from-date-in-pandas-python/
