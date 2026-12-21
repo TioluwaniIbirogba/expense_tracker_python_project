@@ -263,4 +263,3 @@ while True:
             break
         else:
             print("Invalid choice. Try again.")
-            #https://stackoverflow.com/questions/3325467/sqlalchemy-equivalent-to-sql-like-statement
